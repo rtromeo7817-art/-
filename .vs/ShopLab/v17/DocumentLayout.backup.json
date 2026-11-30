@@ -3,24 +3,15 @@
   "WorkspaceRootPath": "C:\\Users\\Student\\ShopLab\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{9F53DE4B-7171-4077-87CD-562160B82A2F}|src\\Shop.Api\\Shop.Api.csproj|c:\\users\\student\\shoplab\\src\\shop.api\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
-      "RelativeMoniker": "D:0:0:{9F53DE4B-7171-4077-87CD-562160B82A2F}|src\\Shop.Api\\Shop.Api.csproj|solutionrelative:src\\shop.api\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Microsoft.Common.props||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Student\\ShopLab\\Directory.Build.props||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Directory.Build.props||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E1FD4987-469E-42CD-A9A9-07D4691AEC77}|tests\\Shop.Tests\\Shop.Tests.csproj|c:\\users\\student\\shoplab\\tests\\shop.tests\\ordertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E1FD4987-469E-42CD-A9A9-07D4691AEC77}|tests\\Shop.Tests\\Shop.Tests.csproj|solutionrelative:tests\\shop.tests\\ordertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9F53DE4B-7171-4077-87CD-562160B82A2F}|src\\Shop.Api\\Shop.Api.csproj|c:\\users\\student\\shoplab\\src\\shop.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9F53DE4B-7171-4077-87CD-562160B82A2F}|src\\Shop.Api\\Shop.Api.csproj|solutionrelative:src\\shop.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9F53DE4B-7171-4077-87CD-562160B82A2F}|src\\Shop.Api\\Shop.Api.csproj|c:\\users\\student\\shoplab\\src\\shop.api\\ordercalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9F53DE4B-7171-4077-87CD-562160B82A2F}|src\\Shop.Api\\Shop.Api.csproj|solutionrelative:src\\shop.api\\ordercalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9F53DE4B-7171-4077-87CD-562160B82A2F}|src\\Shop.Api\\Shop.Api.csproj|c:\\users\\student\\shoplab\\src\\shop.api\\shop.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{9F53DE4B-7171-4077-87CD-562160B82A2F}|src\\Shop.Api\\Shop.Api.csproj|solutionrelative:src\\shop.api\\shop.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     }
   ],
   "DocumentGroupContainers": [
@@ -39,19 +30,32 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": ".gitignore",
-              "DocumentMoniker": "C:\\Users\\Student\\ShopLab\\src\\Shop.Api\\.gitignore",
-              "RelativeDocumentMoniker": "src\\Shop.Api\\.gitignore",
-              "ToolTip": "C:\\Users\\Student\\ShopLab\\src\\Shop.Api\\.gitignore",
-              "RelativeToolTip": "src\\Shop.Api\\.gitignore",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-11-30T08:16:12.968Z",
+              "Title": "Microsoft.Common.props",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Microsoft.Common.props",
+              "RelativeDocumentMoniker": "..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Microsoft.Common.props",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Microsoft.Common.props",
+              "RelativeToolTip": "..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Microsoft.Common.props",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-11-30T08:53:52.008Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "Directory.Build.props",
+              "DocumentMoniker": "C:\\Users\\Student\\ShopLab\\Directory.Build.props",
+              "RelativeDocumentMoniker": "Directory.Build.props",
+              "ToolTip": "C:\\Users\\Student\\ShopLab\\Directory.Build.props",
+              "RelativeToolTip": "Directory.Build.props",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-11-30T08:53:13.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "OrderTests.cs",
               "DocumentMoniker": "C:\\Users\\Student\\ShopLab\\tests\\Shop.Tests\\OrderTests.cs",
               "RelativeDocumentMoniker": "tests\\Shop.Tests\\OrderTests.cs",
@@ -59,47 +63,7 @@
               "RelativeToolTip": "tests\\Shop.Tests\\OrderTests.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T08:13:40.125Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "OrderCalculator.cs",
-              "DocumentMoniker": "C:\\Users\\Student\\ShopLab\\src\\Shop.Api\\OrderCalculator.cs",
-              "RelativeDocumentMoniker": "src\\Shop.Api\\OrderCalculator.cs",
-              "ToolTip": "C:\\Users\\Student\\ShopLab\\src\\Shop.Api\\OrderCalculator.cs",
-              "RelativeToolTip": "src\\Shop.Api\\OrderCalculator.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T08:10:52.464Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Student\\ShopLab\\src\\Shop.Api\\Program.cs",
-              "RelativeDocumentMoniker": "src\\Shop.Api\\Program.cs",
-              "ToolTip": "C:\\Users\\Student\\ShopLab\\src\\Shop.Api\\Program.cs",
-              "RelativeToolTip": "src\\Shop.Api\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T08:10:16.449Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Shop.Api",
-              "DocumentMoniker": "C:\\Users\\Student\\ShopLab\\src\\Shop.Api\\Shop.Api.csproj",
-              "RelativeDocumentMoniker": "src\\Shop.Api\\Shop.Api.csproj",
-              "ToolTip": "C:\\Users\\Student\\ShopLab\\src\\Shop.Api\\Shop.Api.csproj",
-              "RelativeToolTip": "src\\Shop.Api\\Shop.Api.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-11-30T08:10:12.879Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-30T08:13:40.125Z"
             }
           ]
         }
